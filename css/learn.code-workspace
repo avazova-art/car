@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../../learn"
+		},
+		{
+			"path": "../../figma"
+		},
+		{
+			"path": "../../tree"
+		},
+		{
+			"path": "../../fg"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "car"
+	}
+}

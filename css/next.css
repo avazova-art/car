@@ -1,0 +1,171 @@
+@import url(https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;800;900&display=swap);
+
+body {
+  font-family: 'Inter', sans-serif;
+
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+button{
+    border: none;
+    cursor: pointer;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+.header{
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    background-color: rgb(255, 255, 255);
+    backdrop-filter: blur(2px);
+    
+
+}
+.header .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    height: 104px;
+    
+    
+}
+.btn{
+    color: black;
+    height: 48px;
+    width: 48px;
+    background-color: white;
+    font-size: 35px;
+}
+.phone{
+    background-color: rgba(89, 55, 224, 1);
+    color: white;
+    border-radius: 100%;
+    padding: 4px;
+    font-size: 25px;
+    width: 40px;
+    height: 40px;
+}
+.hd{
+    color: black;
+    font-size: 18px;
+}
+
+.car{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.number{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+
+.number{
+    font-size: 16px;
+}
+.links{
+    font-size: 18px;
+    display: flex;
+    gap: 25px;
+}
+
+.page{
+   
+   margin-top: 60px;
+}
+.next{
+   
+    bottom: 15px;
+    right: 15px;
+    color: white;
+}
+
+.previous{
+    
+    bottom: 15px;
+    left: 15px;
+    color: white;
+}
+
+.change{
+    width: 150px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    background-color: orange;
+}
+.changing{
+    width: 150px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    position: fixed;
+    bottom: 15px;
+    left: 15px;
+    background-color: orange;
+}
+
+
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+.us{
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.home{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hm{
+    color: rgb(120, 118, 118);
+}
+.text .container h2{
+    font-size: 35px;
+
+}
+.text{
+    margin-top: 70px;
+}
+.stolb{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: aqua;
+}
+.mm{
+    display: flex;
+    flex-direction: row;
+}
+
+.text .container{
+    display: flex;
+    justify-content: space-between;
+}
